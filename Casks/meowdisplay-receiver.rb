@@ -1,6 +1,6 @@
 cask "meowdisplay-receiver" do
-  version "2.1.0"
-  sha256 "4981863429e85dacf916287e466867ff1c38c838bc364c0ae483739b8d17eaf7"
+  version "2.2.0"
+  sha256 "201fa72e6a2b25d7161cdddc5749e70ea4a4871962b544ba845a7ca7476a6967"
 
   url "https://github.com/raiseCatError/meowdisplay/releases/download/v#{version}/MeowDisplayReceiver.dmg"
   name "MeowDisplay Receiver"

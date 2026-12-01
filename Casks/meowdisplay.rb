@@ -1,6 +1,6 @@
 cask "meowdisplay" do
-  version "2.1.0"
-  sha256 "d02273969b8a00fc7269f69ab6440bae92028bcb55b9e5f4765cb5d925e8c316"
+  version "2.2.0"
+  sha256 "9006068c1d0f69ce24b28ca32a78b219a999d0c83a1e0176813fd20a690e4ca4"
 
   url "https://github.com/raiseCatError/meowdisplay/releases/download/v#{version}/MeowDisplay.dmg"
   name "MeowDisplay"
